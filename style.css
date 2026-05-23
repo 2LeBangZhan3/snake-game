@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    background-color: #1a1a2e;
+    color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+    position: relative;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #4ecca3;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.score-board span {
+    color: #aaa;
+}
+
+#score, #high-score {
+    color: #4ecca3;
+    font-weight: bold;
+}
+
+canvas {
+    border: 3px solid #4ecca3;
+    border-radius: 8px;
+    background-color: #0f0f23;
+    box-shadow: 0 0 20px rgba(78, 204, 163, 0.3);
+}
+
+.controls {
+    margin-top: 15px;
+}
+
+.controls p {
+    color: #888;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+#startBtn {
+    background-color: #4ecca3;
+    color: #1a1a2e;
+}
+
+#startBtn:hover {
+    background-color: #3db892;
+    transform: scale(1.05);
+}
+
+#pauseBtn {
+    background-color: #e74c3c;
+    color: white;
+}
+
+#pauseBtn:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+}
+
+#restartBtn {
+    background-color: #4ecca3;
+    color: #1a1a2e;
+    margin-top: 10px;
+}
+
+#restartBtn:hover {
+    background-color: #3db892;
+    transform: scale(1.05);
+}
+
+.game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 30px 50px;
+    border-radius: 15px;
+    border: 2px solid #e74c3c;
+    text-align: center;
+}
+
+.game-over h2 {
+    color: #e74c3c;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.game-over p {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    canvas {
+        width: 300px;
+        height: 300px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
